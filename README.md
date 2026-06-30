@@ -15,13 +15,13 @@
 
 🎓 Final Year B.E. in Artificial Intelligence & Machine Learning
 
-💡 Passionate about Machine Learning, Data Science, AI, and Backend Development.
+💡 Passionate about Machine Learning, Data Science, AI, and Software Development.
 
-🌱 Currently learning **Deep Learning, NLP, Computer Vision, and Generative AI**
+🌱 Currently learning **Deep Learning, NLP, and Generative AI**
 
-💼 Looking for **AI/ML, Data Science and Software Engineering opportunities**
+💼 Looking for **AI/ML, Data Science, and Software Engineering opportunities**
 
-⚡ Fun Fact: *I enjoy solving real-world problems using Artificial Intelligence.*
+⚡ I enjoy solving real-world problems through data-driven solutions.
 
 ---
 
@@ -45,37 +45,63 @@
 
 # 💻 Tech Stack
 
+### 👨‍💻 Programming Languages
+
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,tensorflow,git,github,vscode,mysql,pandas,numpy,opencv&perline=5"/>
-
+<img src="https://skillicons.dev/icons?i=python,java,mysql" />
 </p>
+
+### 🤖 AI & Machine Learning
+
+- Machine Learning
+- Deep Learning (Fundamentals)
+- Scikit-learn
+- Natural Language Processing (NLP)
+
+### 📊 Data Analysis & Visualization
+
+- Pandas
+- NumPy
+- Matplotlib
+- Power BI
+- Microsoft Excel
+
+### 🛠️ Tools & Platforms
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### 💻 Development Environment
+
+- Jupyter Notebook
+- Google Colab
 
 ---
 
 # 🚀 Featured Projects
 
-## 🏦 Loan Approval Prediction
+## 🏦 Loan Approval Prediction Model
 
-Machine Learning classification model developed using **Scikit-learn** for predicting loan approvals.
+Developed a Machine Learning classification model using **Scikit-learn** to predict loan approvals.
 
 ---
 
 ## 🍽️ Zomato Dataset Analysis
 
-Performed Exploratory Data Analysis (EDA), visualization, and business insights using Python.
+Performed Exploratory Data Analysis (EDA) and built insightful visualizations using Python.
 
 ---
 
 ## 📱 Instagram Data Analysis
 
-Data preprocessing and visualization to analyze engagement and user behaviour.
+Cleaned, analyzed, and visualized Instagram data to generate meaningful insights.
 
 ---
 
 ## ⚙️ Midas Backend Integration
 
-Developed backend transaction processing using **Java**, **Spring Boot**, **REST APIs**, and **H2 Database**.
+Implemented backend transaction processing using **Java**, **Spring Boot**, REST APIs, and H2 Database.
 
 ---
 
@@ -84,7 +110,7 @@ Developed backend transaction processing using **Java**, **Spring Boot**, **REST
 ### 📊 Data Science Intern | Alfido Tech
 
 - Worked on real-world datasets
-- Data preprocessing & visualization
+- Data preprocessing and visualization
 - Machine Learning workflow
 - Insight generation
 
@@ -92,55 +118,46 @@ Developed backend transaction processing using **Java**, **Spring Boot**, **REST
 
 ### 👩‍💼 Vice President | AIML Association
 
-- Organized AI & ML workshops
-- Led technical events
+- Organized AI/ML workshops and technical events
 - Mentored juniors
-- Internship guidance
+- Led technical sessions and student activities
 
 ---
 
 ### 📑 International Conference Presenter
 
-Presented research on
+Presented research on:
 
 **Vehicular Accident Detection and Alert System using Mobile Application**
 
-at **Smartworld 2025 International Conference**
+at the **Smartworld 2025 International Conference**.
 
 ---
 
 # 🏆 Certifications
 
-✔ IBM – Machine Learning for Data Science Projects
-
-✔ IBM – Artificial Intelligence Fundamentals
-
-✔ IBM – Python 101 for Data Science
-
-✔ Deloitte – Data Analytics Job Simulation
-
-✔ JPMorgan Chase – Software Engineering Job Simulation
-
-✔ Coursera – Database Management Essentials
+- IBM – Machine Learning for Data Science Projects
+- IBM – Artificial Intelligence Fundamentals
+- IBM – Python 101 for Data Science
+- Deloitte – Data Analytics Job Simulation
+- JPMorgan Chase – Software Engineering Job Simulation
+- Coursera – Database Management Essentials
 
 ---
 
 # 🌱 Currently Learning
 
 - Deep Learning
-- Computer Vision
 - NLP
 - Generative AI
-- MLOps
+- Advanced Machine Learning
 
 ---
 
 # 🏆 GitHub Trophies
 
 <p align="center">
-
 <img src="https://github-profile-trophy.vercel.app/?username=varsha517&theme=tokyonight&no-frame=true&margin-w=10"/>
-
 </p>
 
 ---
@@ -148,9 +165,7 @@ at **Smartworld 2025 International Conference**
 # 📈 Contribution Graph
 
 <p align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=varsha517&theme=tokyo-night&hide_border=true"/>
-
 </p>
 
 ---
@@ -160,7 +175,7 @@ at **Smartworld 2025 International Conference**
 <p align="center">
 
 <a href="https://linkedin.com/in/s-varsha-a904092b5">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:swathisatheesh2008@gmail.com">
@@ -168,7 +183,7 @@ at **Smartworld 2025 International Conference**
 </a>
 
 <a href="https://github.com/varsha517">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
@@ -176,15 +191,13 @@ at **Smartworld 2025 International Conference**
 ---
 
 <p align="center">
-
-![](https://komarev.com/ghpvc/?username=varsha517&style=for-the-badge&color=blue)
-
+<img src="https://komarev.com/ghpvc/?username=varsha517&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
 </p>
 
 ---
 
 <div align="center">
 
-### ⭐ "Learning never stops. Every project is another step toward building impactful AI solutions."
+### ⭐ *"Learning never stops. Every project is another step toward building impactful AI solutions."*
 
 </div>
