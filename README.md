@@ -29,18 +29,20 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=varsha517&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170"
+src="https://github-readme-stats.vercel.app/api?username=varsha517&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=0"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varsha517&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=varsha517&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=0"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=varsha517&theme=tokyonight&hide_border=true"/>
+<img
+src="https://streak-stats.demolab.com?user=varsha517&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"/>
 
 </p>
-
 ---
 
 # 💻 Tech Stack
@@ -102,6 +104,18 @@ Cleaned, analyzed, and visualized Instagram data to generate meaningful insights
 ## ⚙️ Midas Backend Integration
 
 Implemented backend transaction processing using **Java**, **Spring Boot**, REST APIs, and H2 Database.
+
+---
+
+## 🏡 House Price Prediction Model
+
+Built a regression model to predict house prices using machine learning techniques.
+
+---
+
+### 🤖 AI Resume Analyzer (NEW ⭐)
+
+Built a Streamlit web app that analyzes resumes and gives ATS score + suggestions.
 
 ---
 
